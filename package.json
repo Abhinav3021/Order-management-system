@@ -1,0 +1,30 @@
+{
+  "name": "order-management-system-javascript",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "jest --config jest.config.js",
+    "test:unit": "jest --config jest.config.js test/unit/",
+    "test:integration": "jest --config jest.config.js test/integration/",
+    "test:watch": "jest --config jest.config.js --watch",
+    "test:coverage": "jest --config jest.config.js --coverage"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "config": "^4.1.1",
+    "luxon": "^3.7.1",
+    "winston": "^3.17.0"
+  },
+  "devDependencies": {
+    "@types/jest": "^30.0.0",
+    "eslint": "^9.33.0",
+    "jest": "^30.0.5",
+    "sinon": "^21.0.0",
+    "supertest": "^7.1.4"
+  }
+}

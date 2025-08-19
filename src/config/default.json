@@ -1,0 +1,8 @@
+{
+  "tradingHours": {
+    "start": "10:00",
+    "end": "13:00"
+  },
+  "ordersPerSecond": 100,
+  "timezone": "Asia/Kolkata"
+}
